@@ -1,0 +1,10 @@
+target/
+*.jar
+*.war
+*.log
+.env
+application-local.properties
+.idea/
+*.iml
+.vscode/
+.DS_Store

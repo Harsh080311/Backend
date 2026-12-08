@@ -1,0 +1,12 @@
+# Copy this file to application-local.properties (gitignored) and fill in your local credentials.
+spring.datasource.username=root
+spring.datasource.password=YOUR_MYSQL_PASSWORD
+
+# Razorpay Test / Live Keys (https://dashboard.razorpay.com/app/keys)
+app.razorpay.key-id=rzp_test_YOUR_KEY_ID
+app.razorpay.key-secret=YOUR_RAZORPAY_KEY_SECRET
+app.razorpay.currency=INR
+app.razorpay.allow-test-fallback=true
+
+# Optional CORS origins (supports wildcard ports)
+app.cors.allowed-origins=http://localhost:*,http://127.0.0.1:*
