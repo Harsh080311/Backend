@@ -1,0 +1,10 @@
+target/
+*.jar
+*.war
+*.log
+startup-error.txt
+.git/
+.idea/
+.vscode/
+.env
+src/main/resources/application-local.properties
